@@ -1,0 +1,293 @@
+/* ============================================================
+   Estilos generales (migrados de style.css original).
+   Los valores son los mismos; los colores pasaron a variables.
+   ============================================================ */
+
+/* estilos generales de la pagina */
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: linear-gradient(160deg, var(--c-fondo-1) 0%, var(--c-fondo-2) 100%) fixed;
+    padding: 0;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* En React el body contiene #root; este contenedor hace el papel del
+   body flex del HTML original */
+#root{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#contenido{
+    flex: 1 0 auto;
+}
+
+/* encabezado con el logo y el menu */
+.encabezado{
+    background-color: var(--c-encabezado);
+    color: var(--c-texto-claro);
+    text-align: center;
+    padding: 25px 20px;
+    border-bottom: 4px solid var(--c-turquesa);
+    position: relative;
+}
+
+/* tamaño y forma del logo */
+.logo{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 50%;
+    float: left;
+}
+
+/* titulo NutriVida */
+.titulo-marca{
+    margin: 0;
+    font-size: 2em;
+}
+
+/* texto de abajo del titulo */
+.subtitulo-marca{
+    margin: 5px 0 0;
+    color: var(--c-subtitulo);
+}
+
+/* lista del menu de navegacion */
+.menu-lista{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+    margin: 15px 0 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* links del menu */
+.enlace-menu{
+    text-decoration: none;
+    color: var(--c-sobre-naranja);
+    background-color: var(--c-naranja);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* "Cerrar sesión" es un <button> con el mismo aspecto que los enlaces */
+button.enlace-menu{
+    border: none;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+/* efecto al pasar el mouse por el menu */
+.enlace-menu:hover{
+    background-color: var(--c-naranja-hover);
+}
+
+/* pestaña de la página actual (antes se hacía con JS: scriptservicio.js) */
+.enlace-menu.active{
+    background-color: var(--c-naranja-hover);
+    box-shadow: 0 0 0 2px var(--c-texto-claro);
+}
+
+/* contenedor principal, centra el contenido */
+.contenido{
+    margin: 20px auto;
+    width: 100%;
+    max-width: 930px;
+    box-sizing: border-box;
+    padding: 0 15px;
+}
+
+/* caja de cada seccion de la pagina */
+.seccion{
+    background-color: var(--c-seccion);
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--c-turquesa);
+}
+
+/* titulo de cada seccion */
+.titulo-seccion{
+    color: var(--c-titulo);
+    margin-top: 0;
+}
+
+/* texto normal de cada seccion */
+.texto-seccion{
+    color: var(--c-texto);
+}
+
+/* botones de "ver catalogo" */
+.boton{
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--c-naranja);
+    color: var(--c-sobre-naranja);
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1em;
+}
+
+.boton:hover{
+    background-color: var(--c-naranja-hover);
+}
+
+/* tarjeta de cada especialidad */
+.tarjeta{
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 6px;
+    text-align: center;
+    width: 100%; /* el ancho lo define la columna de Bootstrap */
+    height: 100%;
+    box-sizing: border-box;
+    padding-bottom: 12px;
+}
+
+/* recuadro grande de imagen (seccion nosotros) */
+.espacio-imagen{
+    width: 100%;
+    height: 300px;
+    border-radius: 6px 6px 0 0;
+    overflow: hidden;
+}
+
+.espacio-imagen img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* recuadro chico de imagen (tarjetas especialidades) */
+.espacio-imagen2{
+    width: 100%;
+    height: 150px;
+    border-radius: 6px 6px 0 0;
+    overflow: hidden;
+}
+
+.espacio-imagen2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* titulo dentro de la tarjeta */
+.titulo-tarjeta{
+    margin: 10px 0 5px;
+    color: var(--c-titulo);
+    font-size: 1.05em;
+}
+
+/* texto dentro de la tarjeta */
+.texto-tarjeta{
+    margin: 0 10px;
+    font-size: 0.9em;
+    color: var(--c-texto);
+}
+
+/* fila con los numeros/datos de la clinica */
+.dato-clinica{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* cada cuadro de dato */
+.dato-clinica div{
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 6px;
+    padding: 10px 15px;
+    min-width: 100px;
+    color: var(--c-texto);
+}
+
+/* numero grande dentro del dato */
+.dato-clinica strong{
+    display: block;
+    font-size: 1.3em;
+    color: var(--c-titulo);
+}
+
+/* caja que envuelve el video, solo para el borde y las esquinas */
+.video-caja{
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--c-borde);
+    background-color: #000;
+}
+
+/* el video, mantiene su propia proporcion */
+.mi-video{
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    display: block;
+}
+
+/* aviso cuando el archivo de video no se pudo cargar */
+.video-no-disponible{
+    margin: 0;
+    padding: 18px;
+    border: 1px dashed var(--c-borde);
+    border-radius: 6px;
+    background-color: var(--c-tarjeta);
+    color: var(--c-texto);
+    text-align: center;
+}
+
+/* pie de pagina */
+.pie{
+    background-color: var(--c-encabezado);
+    text-align: center;
+    padding: 20px;
+    color: var(--c-texto-claro);
+}
+
+.pie--separado{
+    margin-top: 30px;
+}
+
+/* nombre de la clinica en el pie */
+.pie-marca{
+    margin: 4px 0;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* datos de contacto en el pie */
+.pie-texto{
+    margin: 4px 0;
+}
+
+/* linea de copyright, un poco mas tenue */
+.pie-copyright{
+    opacity: 0.75;
+    font-size: 0.85em;
+}
+
+/* mensajes de accion (antes solo existía en el detalle) */
+.mensaje-accion{
+    margin-top: 10px;
+    color: var(--c-titulo);
+    font-weight: bold;
+    min-height: 1.2em;
+}

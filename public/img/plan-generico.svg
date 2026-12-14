@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Imagen genérica de plan">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfe6ef"/>
+      <stop offset="1" stop-color="#d3e4f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#fondo)"/>
+  <circle cx="200" cy="150" r="78" fill="#f7fbff" stroke="#1b6ca8" stroke-width="4"/>
+  <path d="M200 98c-4 20-22 30-22 54a22 22 0 0 0 44 0c0-24-18-34-22-54z" fill="#2a9d8f"/>
+  <path d="M200 98c10-14 26-16 34-14-2 12-12 22-34 14z" fill="#12355b"/>
+  <text x="200" y="262" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" fill="#12355b" font-weight="bold">Plan NutriVida</text>
+</svg>

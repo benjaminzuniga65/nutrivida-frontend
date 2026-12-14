@@ -1,0 +1,27 @@
+// ============================================================
+// React Bootstrap se usa en formularios, alertas, tabla del panel y
+// en la grilla responsiva (Row / Col). Por eso NO se importa
+// bootstrap.css completo: el "reboot" de Bootstrap cambiaría
+// tipografías, márgenes y colores del diseño original.
+// Aquí se cargan únicamente los módulos que usan los componentes.
+// ============================================================
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/tables";
+@import "bootstrap/scss/close";
+@import "bootstrap/scss/alert";
+
+// Grilla responsiva: .row, .col, .row-cols-{breakpoint}-{n} y gutters .g-*
+// (la usan GrillaPlanes, SeccionEspecialidades, SeccionNosotros, DetallePlan
+// y el registro). Como no se carga el reboot, las columnas necesitan su
+// propio box-sizing: Bootstrap lo agrega cuando existe esta variable.
+$include-column-box-sizing: true;
+@import "bootstrap/scss/grid";

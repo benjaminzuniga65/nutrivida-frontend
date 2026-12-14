@@ -1,0 +1,298 @@
+/* ============================================================
+   Páginas nuevas de la versión React: Panel de control, Carrito,
+   Mi perfil y Error 404. Reutilizan los mismos colores, bordes y
+   tarjetas del diseño original.
+   ============================================================ */
+
+/* ---------- Panel de control ---------- */
+.formulario-admin{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    column-gap: 20px;
+}
+
+.formulario-admin .campo-ancho{
+    grid-column: 1 / -1;
+}
+
+.acciones-formulario{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    grid-column: 1 / -1;
+}
+
+.acciones-formulario .boton-formulario{
+    width: auto;
+    flex: 1 1 160px;
+}
+
+.boton-formulario.secundario{
+    background-color: transparent;
+    border: 2px solid var(--c-naranja);
+    color: var(--c-titulo);
+}
+
+.boton-formulario.secundario:hover{
+    background-color: var(--c-naranja);
+    color: var(--c-sobre-naranja);
+}
+
+/* tabla de planes (React Bootstrap Table) */
+.tabla-planes{
+    --bs-table-bg: var(--c-tarjeta);
+    --bs-table-color: var(--c-texto);
+    --bs-table-border-color: var(--c-borde);
+    --bs-table-striped-bg: var(--c-seccion);
+    --bs-table-striped-color: var(--c-texto);
+    margin-bottom: 0;
+    font-size: 0.9em;
+    vertical-align: middle;
+}
+
+.tabla-planes th{
+    color: var(--c-titulo);
+}
+
+.tabla-planes td,
+.tabla-planes th{
+    padding: 8px 10px;
+}
+
+.tabla-planes img{
+    width: 56px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.acciones-fila{
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.boton-mini{
+    border: none;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-family: inherit;
+    font-size: 0.85em;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: var(--c-encabezado);
+    color: #eaf4ff;
+}
+
+.boton-mini:hover{
+    background-color: var(--c-turquesa);
+}
+
+.boton-mini.peligro{
+    background-color: var(--c-naranja);
+    color: var(--c-sobre-naranja);
+}
+
+.boton-mini.peligro:hover{
+    background-color: var(--c-naranja-hover);
+}
+
+.nota-panel{
+    color: var(--c-texto);
+    font-size: 0.85em;
+    margin: 0 0 15px;
+}
+
+/* ---------- Carrito ---------- */
+.carrito-lista{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item-carrito{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.item-carrito-imagen{
+    width: 80px;
+    height: 60px;
+    border-radius: 4px;
+    overflow: hidden;
+    flex: 0 0 auto;
+}
+
+.item-carrito-imagen img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.item-carrito-info{
+    flex: 1 1 180px;
+}
+
+.item-carrito-nombre{
+    margin: 0;
+    color: var(--c-titulo);
+    font-size: 1em;
+}
+
+.item-carrito-precio{
+    margin: 2px 0 0;
+    color: var(--c-texto);
+    font-size: 0.85em;
+}
+
+.item-carrito .selector-sesiones{
+    margin: 0;
+}
+
+.item-carrito-subtotal{
+    font-weight: bold;
+    color: var(--c-precio);
+    min-width: 80px;
+    text-align: right;
+}
+
+.carrito-vacio{
+    text-align: center;
+    color: var(--c-texto);
+}
+
+.resumen-pago .total-caja{
+    font-size: 1.1em;
+}
+
+.resumen-pago .boton{
+    margin-right: 10px;
+}
+
+/* ---------- Mi perfil ---------- */
+.perfil-cabecera{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.perfil-avatar{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--c-encabezado);
+    color: #eaf4ff;
+    border: 3px solid var(--c-turquesa);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6em;
+    font-weight: bold;
+    flex: 0 0 auto;
+}
+
+.perfil-cabecera h2{
+    margin: 0;
+}
+
+.perfil-cabecera p{
+    margin: 4px 0 0;
+}
+
+.perfil-datos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin: 0;
+}
+
+.perfil-dato{
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.perfil-dato dt{
+    font-size: 0.8em;
+    color: var(--c-texto);
+    font-weight: normal;
+}
+
+.perfil-dato dd{
+    margin: 2px 0 0;
+    font-weight: bold;
+    color: var(--c-titulo);
+    overflow-wrap: anywhere;
+}
+
+/* ---------- Error 404 ---------- */
+.pagina-404{
+    text-align: center;
+}
+
+.pagina-404 .codigo-404{
+    font-size: 4em;
+    font-weight: bold;
+    color: var(--c-turquesa);
+    margin: 0;
+}
+
+/* ============================================================
+   Tercera entrega: roles, reservas y usuarios (datos desde la API)
+   ============================================================ */
+
+/* Insignia con el rol (USER / ADMIN) en el menú y en la tabla de usuarios */
+.insignia-rol{
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    border-radius: 10px;
+    font-size: 0.7em;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    background-color: var(--c-turquesa);
+    color: #ffffff;
+    vertical-align: middle;
+}
+
+/* Lista de planes dentro de una reserva */
+.lista-detalle-reserva{
+    margin: 0;
+    padding-left: 16px;
+}
+
+/* Estado de la reserva en "Mis reservas" */
+.estado-reserva{
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    border: 1px solid currentColor;
+}
+
+.estado-reserva.confirmada{ color: var(--c-precio); }
+.estado-reserva.atendida{ color: var(--c-exito); }
+.estado-reserva.anulada{ color: var(--c-error); }
+
+/* Selector de estado en la tabla del administrador */
+.select-mini{
+    min-width: 130px;
+    background-color: var(--c-tarjeta);
+    color: var(--c-texto);
+    border-color: var(--c-borde);
+}

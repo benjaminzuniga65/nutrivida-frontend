@@ -1,0 +1,110 @@
+/* ============================================================
+   Responsividad y elementos añadidos al encabezado
+   (botón de tema y botón de menú móvil)
+   ============================================================ */
+
+/* botón claro / oscuro, arriba a la derecha del encabezado */
+.boton-tema{
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: 2px solid var(--c-subtitulo);
+    background-color: transparent;
+    color: var(--c-texto-claro);
+    border-radius: 16px;
+    padding: 3px 12px;
+    font-family: inherit;
+    font-size: 0.8em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-tema:hover{
+    background-color: rgba(234, 244, 255, 0.15);
+}
+
+/* botón hamburguesa: solo visible en móvil */
+.boton-menu{
+    display: none;
+    margin: 12px auto 0;
+}
+
+/* contador del carrito dentro del menú */
+.contador-carrito{
+    display: inline-block;
+    min-width: 1.4em;
+    padding: 0 5px;
+    margin-left: 4px;
+    border-radius: 10px;
+    background-color: var(--c-encabezado);
+    color: #eaf4ff;
+    font-size: 0.85em;
+    text-align: center;
+}
+
+:root[data-tema="oscuro"] .contador-carrito{
+    background-color: #eaf4ff;
+    color: #12355b;
+}
+
+/* ---------- Tablet / móvil ---------- */
+@media (max-width: 700px){
+    .encabezado{
+        padding: 18px 12px 14px;
+    }
+
+    .titulo-marca{
+        font-size: 1.6em;
+    }
+
+    /* 1. Menú colapsable */
+    .boton-menu{
+        display: block;
+    }
+
+    .menu-lista{
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .menu-lista.abierto{
+        display: flex;
+    }
+
+    .boton-tema{
+        top: 6px;
+        right: 8px;
+        padding: 2px 10px;
+    }
+
+    /* 2. Las columnas (catálogo, especialidades, nosotros, detalle y registro)
+          las ajusta la grilla de Bootstrap con sus breakpoints sm / md / lg */
+
+    /* 3. Imágenes más bajas en pantallas chicas */
+    .espacio-imagen{
+        height: 220px;
+    }
+
+    .tarjeta{
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    /* 4. Formularios con menos relleno */
+    .ficha-login,
+    .ficha-registro{
+        padding: 20px 14px;
+    }
+
+    .item-carrito-subtotal{
+        text-align: left;
+    }
+
+    .contenido{
+        padding: 0 10px;
+    }
+}

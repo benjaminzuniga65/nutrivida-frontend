@@ -1,0 +1,154 @@
+/* ============================================================
+   Catálogo (migrado de styleservicio.css)
+   ============================================================ */
+
+.encabezado-pagina{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.encabezado-pagina .titulo-seccion{
+    font-size: 1.8em;
+}
+
+/* Las columnas del catálogo las arma la grilla de Bootstrap (Row / Col en GrillaPlanes.jsx) */
+
+.producto-tarjeta{
+    height: 100%; /* todas las tarjetas de una fila quedan del mismo alto */
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.producto-imagen{
+    width: 100%;
+    height: 170px;
+    overflow: hidden;
+    position: relative;
+}
+
+.producto-imagen img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.producto-info{
+    padding: 12px 15px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.producto-nombre{
+    color: var(--c-titulo);
+    margin: 5px 0;
+    font-size: 1.15em;
+}
+
+.producto-descripcion{
+    color: var(--c-texto);
+    font-size: 0.9em;
+    flex: 1;
+}
+
+.producto-precio{
+    color: var(--c-precio);
+    font-weight: bold;
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+/* ----- Añadidos de la versión React ----- */
+
+/* etiqueta con la especialidad del plan */
+.producto-categoria{
+    display: inline-block;
+    align-self: center;
+    font-size: 0.75em;
+    font-weight: bold;
+    color: var(--c-texto-claro);
+    background-color: var(--c-turquesa);
+    border-radius: 10px;
+    padding: 2px 10px;
+    margin: 0;
+}
+
+/* corazón de favoritos sobre la imagen */
+.boton-favorito{
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(247, 251, 255, 0.92);
+    color: #12355b;
+    font-size: 1.2em;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.boton-favorito:hover{
+    background-color: #ffffff;
+}
+
+.boton-favorito.activo{
+    color: #d6336c;
+}
+
+/* barra de búsqueda y filtros */
+.barra-filtros{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.campo-busqueda{
+    width: 100%;
+    max-width: 420px;
+    align-self: center;
+}
+
+.filtros-categorias{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.chip-filtro{
+    border: 1px solid var(--c-borde);
+    background-color: var(--c-tarjeta);
+    color: var(--c-titulo);
+    border-radius: 16px;
+    padding: 5px 14px;
+    font-family: inherit;
+    font-size: 0.9em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.chip-filtro:hover{
+    border-color: var(--c-turquesa);
+}
+
+.chip-filtro.activo{
+    background-color: var(--c-naranja);
+    border-color: var(--c-naranja);
+    color: var(--c-sobre-naranja);
+}
+
+.sin-resultados{
+    text-align: center;
+    color: var(--c-texto);
+    padding: 20px 0 5px;
+}

@@ -1,0 +1,149 @@
+/* ============================================================
+   Detalle del plan (migrado de styleDetalleCat.css)
+   ============================================================ */
+
+/* .detalle-producto es un Row de Bootstrap: imagen (md=5) e información (md=7) */
+
+.detalle-imagen{
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--c-borde);
+    height: 280px;
+}
+
+.detalle-imagen img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.detalle-precio{
+    color: var(--c-precio);
+    font-weight: bold;
+    font-size: 1.6em;
+    margin: 10px 0;
+}
+
+.detalle-adicional{
+    display: none;
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 6px;
+    padding: 12px 15px;
+    margin: 12px 0;
+    color: var(--c-texto);
+}
+
+.detalle-adicional.visible{
+    display: block;
+}
+
+.selector-sesiones{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    color: var(--c-titulo);
+}
+
+.selector-sesiones button{
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--c-encabezado);
+    color: #eaf4ff;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+.selector-sesiones button:hover{
+    background-color: var(--c-turquesa);
+}
+
+.selector-sesiones span{
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: var(--c-titulo);
+}
+
+.total-caja{
+    background-color: var(--c-seccion);
+    border-left: 4px solid var(--c-turquesa);
+    border-radius: 6px;
+    padding: 10px 15px;
+    margin: 15px 0;
+    color: var(--c-texto);
+}
+
+.total-caja strong{
+    color: var(--c-titulo);
+}
+
+.enlace-volver{
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--c-titulo);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace-volver:hover{
+    text-decoration: underline;
+}
+
+/* ----- Añadidos de la versión React ----- */
+
+/* datos de contexto del plan: especialidad, modalidad, duración */
+.detalle-datos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 6px;
+    padding: 0;
+    list-style: none;
+}
+
+.detalle-datos li{
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-size: 0.85em;
+    color: var(--c-texto);
+}
+
+.acciones-detalle{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.acciones-detalle .boton{
+    margin-top: 10px;
+}
+
+.boton-secundario{
+    background-color: transparent;
+    border: 2px solid var(--c-naranja);
+    color: var(--c-titulo);
+    padding: 8px 16px;
+}
+
+.boton-secundario:hover{
+    background-color: var(--c-naranja);
+    color: var(--c-sobre-naranja);
+}
+
+/* el corazón de favoritos, cuando va junto a los botones del detalle */
+.acciones-detalle .boton-favorito{
+    position: static;
+    margin-top: 10px;
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--c-naranja);
+    background-color: var(--c-tarjeta);
+}

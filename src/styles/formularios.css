@@ -1,0 +1,209 @@
+/* ============================================================
+   Formularios de Login y Registro (migrados de styleLogin.css
+   y styleRegistro.css). Los inputs usan React Bootstrap
+   (Form.Control / Form.Select / Form.Check) y conservan estas clases.
+   ============================================================ */
+
+/* centra el formulario en la pagina y crece para empujar el pie hacia abajo */
+.contenedor-login,
+.contenedor-registro{
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contenedor-login{
+    align-items: center;
+    flex: 1;
+}
+
+/* ancho del formulario */
+.formulario-login,
+.formulario-registro{
+    width: 100%;
+    max-width: 420px;
+}
+
+/* caja donde va todo el formulario */
+.ficha-login,
+.ficha-registro{
+    background-color: var(--c-seccion);
+    border: none;
+    border-left: 4px solid var(--c-turquesa);
+    border-top: 6px solid var(--c-naranja);
+    border-radius: 6px;
+    padding: 25px 22px;
+}
+
+/* titulo del formulario */
+.titulo-formulario{
+    color: var(--c-titulo);
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 0 6px;
+}
+
+/* separación entre campos (reemplaza los <br/><br/> del HTML original) */
+.grupo-campo{
+    margin-bottom: 18px;
+}
+
+/* etiquetas de cada campo */
+.etiqueta-campo{
+    display: block;
+    color: var(--c-titulo);
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* estilo de los input y el select */
+.campo-input{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--c-borde);
+    border-radius: 4px;
+    background-color: var(--c-tarjeta);
+    color: var(--c-titulo);
+    font-family: inherit;
+    font-size: 1em;
+    line-height: normal;
+    box-sizing: border-box;
+}
+
+.campo-input::placeholder{
+    color: var(--c-texto);
+    opacity: 0.6;
+}
+
+/* el select de Bootstrap reserva espacio a la derecha para la flecha */
+select.campo-input{
+    padding-right: 2.25rem;
+}
+
+/* borde cuando se hace click en el input */
+.campo-input:focus{
+    outline: none;
+    border-color: var(--c-turquesa);
+    background-color: var(--c-tarjeta);
+    color: var(--c-titulo);
+    box-shadow: 0 0 0 2px rgba(42, 157, 143, 0.25);
+}
+
+textarea.campo-input{
+    resize: vertical;
+}
+
+/* campo con error de validación */
+.campo-input.is-invalid{
+    border-color: var(--c-error);
+}
+
+.campo-input.is-invalid:focus{
+    border-color: var(--c-error);
+    box-shadow: 0 0 0 2px rgba(180, 35, 24, 0.2);
+}
+
+/* mensaje de error bajo cada campo */
+.mensaje-error{
+    display: block;
+    color: var(--c-error);
+    font-size: 0.85em;
+    margin-top: 5px;
+}
+
+.texto-ayuda{
+    display: block;
+    color: var(--c-texto);
+    font-size: 0.8em;
+    margin-top: 4px;
+}
+
+/* boton enviar */
+.boton-formulario{
+    display: block;
+    width: 100%;
+    background-color: var(--c-naranja);
+    color: var(--c-sobre-naranja);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1em;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.boton-formulario:hover{
+    background-color: var(--c-naranja-hover);
+}
+
+/* espacio para los links de abajo del boton */
+.enlace-secundario{
+    text-align: center;
+    margin-top: 14px;
+}
+
+.enlace-secundario + .enlace-secundario{
+    margin-top: 10px;
+}
+
+/* links para ir a registrarse / login / inicio */
+.enlace-formulario{
+    color: var(--c-titulo);
+    font-size: 0.9em;
+    text-decoration: underline;
+}
+
+.enlace-formulario:hover{
+    color: var(--c-naranja-hover);
+}
+
+/* caja que contiene los radio de modalidad */
+.grupo-radio{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: var(--c-tarjeta);
+    border: 1px solid var(--c-borde);
+    border-radius: 4px;
+    padding: 10px 12px;
+    margin-top: 4px;
+    flex-wrap: wrap;
+}
+
+.grupo-radio.is-invalid{
+    border-color: var(--c-error);
+}
+
+.grupo-radio .form-check{
+    margin: 0;
+}
+
+/* texto al lado de cada radio button */
+.grupo-radio .form-check-label{
+    color: var(--c-titulo);
+    font-weight: normal;
+    margin-right: 4px;
+}
+
+.grupo-radio .form-check-input:checked{
+    background-color: var(--c-turquesa);
+    border-color: var(--c-turquesa);
+}
+
+/* Avisos de éxito / error del formulario (React Bootstrap Alert) */
+.aviso-formulario{
+    margin-bottom: 14px;
+    font-size: 0.9em;
+}
+
+/* Flecha del select en tema oscuro */
+:root[data-tema="oscuro"] select.campo-input{
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23eaf4ff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+/* Peso y estatura van en una fila con la grilla de Bootstrap (Row / Col en FormularioRegistro.jsx) */

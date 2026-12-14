@@ -1,0 +1,46 @@
+/* ============================================================
+   Variables de color.
+   El tema CLARO usa exactamente los colores del CSS original.
+   El tema OSCURO solo redefine estas variables.
+   ============================================================ */
+:root {
+    --c-fondo-1: #e6f0f7;        /* degradado del body (inicio) */
+    --c-fondo-2: #cfe6ef;        /* degradado del body (fin) */
+    --c-encabezado: #12355b;     /* fondo de encabezado y pie, botones del selector */
+    --c-titulo: #12355b;         /* títulos y etiquetas */
+    --c-sobre-naranja: #12355b;  /* texto sobre botones naranjos */
+    --c-texto-claro: #eaf4ff;    /* texto sobre fondos oscuros */
+    --c-turquesa: #2a9d8f;       /* bordes de acento */
+    --c-subtitulo: #a9cce3;      /* subtítulo del encabezado y textos del pie */
+    --c-naranja: #ff8a5b;        /* botones y menú */
+    --c-naranja-hover: #e0693a;
+    --c-seccion: #d3e4f0;        /* fondo de cada sección */
+    --c-texto: #33475b;          /* texto normal */
+    --c-tarjeta: #f7fbff;        /* fondo de tarjetas e inputs */
+    --c-borde: #1b6ca8;          /* bordes de tarjetas e inputs */
+    --c-precio: #1b6ca8;
+    --c-pie-copy: #8fb3cf;
+    --c-error: #b42318;
+    --c-exito: #1d6f42;
+}
+
+:root[data-tema="oscuro"] {
+    --c-fondo-1: #0d1824;
+    --c-fondo-2: #14283a;
+    --c-encabezado: #0a2240;
+    --c-titulo: #eaf4ff;
+    --c-sobre-naranja: #12355b;
+    --c-texto-claro: #eaf4ff;
+    --c-turquesa: #2a9d8f;
+    --c-subtitulo: #a9cce3;
+    --c-naranja: #ff8a5b;
+    --c-naranja-hover: #e0693a;
+    --c-seccion: #1c3148;
+    --c-texto: #c3d5e6;
+    --c-tarjeta: #14263a;
+    --c-borde: #3f8fc9;
+    --c-precio: #6cb9ee;
+    --c-pie-copy: #8fb3cf;
+    --c-error: #ff9b8f;
+    --c-exito: #7be0a6;
+}
